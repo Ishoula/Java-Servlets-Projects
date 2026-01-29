@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Calculator</title>
+<style>
+    /* Basic Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #f0f2f5;
+    }
+
+    form {
+        background-color: #fff;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        width: 300px;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        padding: 10px 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus {
+        border-color: #007bff;
+        outline: none;
+    }
+
+    .operations {
+        margin-bottom: 20px;
+    }
+
+    .operations label {
+        margin-right: 15px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    input[type="submit"] {
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        padding: 12px 20px;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #0056b3;
+    }
+
+    input[type="radio"] {
+        margin-right: 5px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+<form action="add" method="post">
+    <h2>Simple Calculator</h2>
+    <p>First number: <input type="text" name="num1" placeholder="Enter first number"><br></p>]
+    <p>Second number: <input type="text" name="num2" placeholder="Enter second number"><br></p>p>
+    <div class="operations">
+        <label><input type="radio" value="1" name="operation" checked> Add</label>
+        <label><input type="radio" value="2" name="operation"> Subtract</label>
+        <label><input type="radio" value="3" name="operation"> Multiply</label>
+        <label><input type="radio" value="4" name="operation"> Divide</label>
+    </div>
+    <input type="submit" value="Calculate">
+</form>
+</body>
+</html>

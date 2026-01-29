@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app id="WebApp_ID" version="2.4" xmlns="http://java.sun.com/xml/ns/j2ee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+	<display-name>ServletRevise</display-name>
+	<welcome-file-list>
+		<welcome-file>home.html</welcome-file>
+	</welcome-file-list>
+	<servlet>
+	<servlet-name>operations</servlet-name>
+	<servlet-class>com.shoula.servlet.OperationsServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>operations</servlet-name>
+	<url-pattern>/calc</url-pattern>
+	</servlet-mapping>
+	<servlet>
+	<servlet-name>add</servlet-name>
+	<servlet-class>com.shoula.servlet.AddServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>add</servlet-name>
+	<url-pattern>/add</url-pattern>
+	</servlet-mapping>
+	<servlet>
+	<servlet-name>multiply</servlet-name>
+	<servlet-class>com.shoula.servlet.MultiplyServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>multiply</servlet-name>
+	<url-pattern>/multiply</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>subtract</servlet-name>
+	<servlet-class>com.shoula.servlet.SubtractServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>subtract</servlet-name>
+	<url-pattern>/subtract</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>divide</servlet-name>
+	<servlet-class>com.shoula.servlet.DivideServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>divide</servlet-name>
+	<url-pattern>/divide</url-pattern>
+	</servlet-mapping>
+	<servlet>
+	<servlet-name>header</servlet-name>
+	<servlet-class>com.shoula.servlet.HeaderServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>header</servlet-name>
+	<url-pattern>/header</url-pattern>
+	</servlet-mapping>
+		<servlet>
+	<servlet-name>footer</servlet-name>
+	<servlet-class>com.shoula.servlet.FooterServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>footer</servlet-name>
+	<url-pattern>/footer</url-pattern>
+	</servlet-mapping>
+	
+</web-app>
